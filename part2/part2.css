@@ -1,0 +1,80 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        position: relative;
+    }
+
+    h1 {
+        color: #ff6f67;
+        font-size: 2.5rem;
+        text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .buttons {
+        position: relative;
+        width: 500px;
+        height: 160px;
+    }
+
+    button {
+        padding: 20px 40px;
+        font-size: 2rem;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        transition: .3s all;
+
+    }
+
+    #sim {
+        background-color: #4ade80;
+        color: #fff;
+        position: absolute;
+        left: 30px;
+    }
+
+    #nao {
+        background-color: #f87171;
+        color: #fff;
+        position: absolute;
+        right: 30px;
+    }
+
+    #sim:hover {
+        transform: scale(1.15);
+        background-color: #22c55e;
+    }
+
+    .message {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 4rem;
+        color: #4ade80;
+        display: none;
+        text-align: center;
+        text-shadow: 0 0 20px white;
+        z-index: 10;
+    }
+
+    .message img {
+        width: 100px;
+        height: 100px;
+
+    }
